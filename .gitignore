@@ -1,0 +1,27 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Data — raw and processed data are typically not committed
+data/raw/
+data/processed/
+
+# Environment
+.env
+.env.*
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build output
+dist/
+build/
+web/.next/
+
+# Generated public assets (copied by `npm run copy-assets`)
+web/public/maplibre-gl*.mjs
+web/public/data/

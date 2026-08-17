@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* ── MapLibre popup styles ─────────────────────────────────────── */
+
+.well-popup .maplibregl-popup-content {
+  padding: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.popup-inner {
+  padding: 12px 14px;
+}
+
+.popup-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #f3f4f6;
+  padding-bottom: 6px;
+}
+
+.popup-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.popup-table tr:not(:last-child) td {
+  padding-bottom: 4px;
+}
+
+.popup-label {
+  color: #6b7280;
+  padding-right: 10px;
+  white-space: nowrap;
+  vertical-align: top;
+}
+
+.popup-value {
+  color: #111827;
+  font-weight: 500;
+}

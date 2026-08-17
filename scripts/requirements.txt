@@ -1,0 +1,6 @@
+pandas>=2.2
+geopandas>=0.14
+requests>=2.32
+shapely>=2.0
+pyproj>=3.6
+openpyxl>=3.1
