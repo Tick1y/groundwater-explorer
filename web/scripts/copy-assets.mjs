@@ -30,6 +30,7 @@ const dataDir = join(webDir, "..", "data", "processed");
 const dataFiles = [
   "wells.geojson",
   "measurements.json",
+  "dtw_voronoi.geojson",
 ];
 
 async function main() {
