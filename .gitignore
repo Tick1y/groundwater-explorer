@@ -4,7 +4,6 @@ Thumbs.db
 
 # Data — raw and processed data are typically not committed
 data/raw/
-data/processed/
 
 # Environment
 .env
